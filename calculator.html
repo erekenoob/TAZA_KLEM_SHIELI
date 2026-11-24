@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор — TAZA KILEM SHIELI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand">
+        <img src="img/tazaklem.jpg" alt="TAZA KILEM логотип" class="brand__logo">
+        <div class="brand__text">
+          <span class="brand__title">TAZA KILEM</span>
+          <span class="brand__subtitle" data-i18n="brand_sub">кілем жуу орталығы • Шиелі</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav__link" data-i18n="nav_home">Главная</a>
+        <a href="calculator.html" class="nav__link active" data-i18n="nav_calc">Калькулятор</a>
+        <a href="contacts.html" class="nav__link" data-i18n="nav_contacts">Контакты</a>
+      </nav>
+
+      <div class="header__controls">
+        <div class="lang-switcher" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn" data-lang="kz">KZ</button>
+          <button type="button" class="lang-btn active" data-lang="ru">RU</button>
+        </div>
+
+        <button type="button" class="burger" id="burgerBtn" aria-label="Меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <h1 class="section__title" data-i18n="calc_title">Калькулятор стоимости стирки</h1>
+          <p class="section__subtitle" data-i18n="calc_subtitle">
+            Введите длину и ширину ковра в метрах (тариф: 450 ₸ за 1 м²). После заполнения размеров автоматически появится строка для следующего ковра.
+          </p>
+        </div>
+
+        <div class="calc-wrapper">
+          <!-- Список ковров (генерируется и обновляется классом TazaKilemApp) -->
+          <div id="carpetList" class="carpet-list"></div>
+
+          <!-- Итоговая панель -->
+          <!-- Итоговая панель и данные для вывоза -->
+          <div class="calc-summary">
+            <div class="calc-summary__stats">
+              <div class="stat-box">
+                <span class="stat-box__label" data-i18n="calc_total_count">Количество ковров:</span>
+                <strong class="stat-box__value" id="totalCarpets">0</strong>
+              </div>
+              <div class="stat-box">
+                <span class="stat-box__label" data-i18n="calc_total_area">Общая площадь:</span>
+                <strong class="stat-box__value"><span id="totalArea">0.00</span> м²</strong>
+              </div>
+              <div class="stat-box stat-box--highlight">
+                <span class="stat-box__label" data-i18n="calc_total_price">Общая сумма:</span>
+                <strong class="stat-box__value"><span id="totalPrice">0</span> ₸</strong>
+              </div>
+            </div>
+
+            <!-- Поля для адреса и телефона клиента -->
+            <div class="client-details">
+              <div class="field-group">
+                <label for="clientAddress" data-i18n="calc_address_label">Адрес вывоза (улица, дом):</label>
+                <input
+                  type="text"
+                  id="clientAddress"
+                  data-i18n-placeholder="calc_address_placeholder"
+                  placeholder="Например: ул. Абая, 15"
+                >
+              </div>
+              <div class="field-group">
+                <label for="clientPhone" data-i18n="calc_phone_label">Ваш номер телефона:</label>
+                <input
+                  type="tel"
+                  id="clientPhone"
+                  data-i18n-placeholder="calc_phone_placeholder"
+                  placeholder="+7 (777) 123-45-67"
+                >
+              </div>
+            </div>
+
+            <div class="calc-summary__actions">
+              <button type="button" id="resetCalcBtn" class="btn btn--ghost" data-i18n="calc_reset">Очистить всё</button>
+              <button type="button" id="sendWhatsappBtn" class="btn btn--whatsapp" data-i18n="calc_send_wa">Отправить расчет в WhatsApp</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 TAZA KILEM SHIELI — <span data-i18n="footer_rights">Кілем жуу орталығы. Все права защищены.</span></p>
+      <a href="contacts.html" class="footer__link" data-i18n="nav_contacts">Контакты</a>
+    </div>
+  </footer>
+
+  <!-- Подключение jQuery и нашего класса -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/jquery-app.js"></script>
+</body>
+</html>

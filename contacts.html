@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — TAZA KILEM SHIELI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand">
+        <img src="img/tazaklem.jpg" alt="TAZA KILEM логотип" class="brand__logo">
+        <div class="brand__text">
+          <span class="brand__title">TAZA KILEM</span>
+          <span class="brand__subtitle" data-i18n="brand_sub">кілем жуу орталығы • Шиелі</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav__link" data-i18n="nav_home">Главная</a>
+        <a href="calculator.html" class="nav__link" data-i18n="nav_calc">Калькулятор</a>
+        <a href="contacts.html" class="nav__link active" data-i18n="nav_contacts">Контакты</a>
+      </nav>
+
+      <div class="header__controls">
+        <div class="lang-switcher" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn" data-lang="kz">KZ</button>
+          <button type="button" class="lang-btn active" data-lang="ru">RU</button>
+        </div>
+
+        <button type="button" class="burger" id="burgerBtn" aria-label="Меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <h1 class="section__title" data-i18n="cont_title">Свяжитесь с нами</h1>
+          <p class="section__subtitle" data-i18n="cont_subtitle">Бесплатный вывоз и доставка ковров по всему поселку Шиели</p>
+        </div>
+
+        <!-- Фирменная цитата -->
+        <blockquote class="quote-banner">
+          <img src="img/tazaklem.jpg" alt="Логотип Таза Кілем" class="quote-banner__logo">
+          <div class="quote-banner__content">
+            <p class="quote-banner__text" data-i18n="cont_quote">
+              «Чистота — это не просто услуга, это наше имя и репутация в каждом доме.»
+            </p>
+            <cite class="quote-banner__author">— TAZA KLEM SHIELI</cite>
+          </div>
+        </blockquote>
+
+        <!-- Карточки контактов -->
+        <div class="grid grid--3">
+          <!-- WhatsApp -->
+          <div class="contact-card">
+            <span class="contact-card__label">WhatsApp</span>
+            <h2 class="contact-card__value">+7 (747) 574-33-93</h2>
+            <p class="contact-card__note" data-i18n="cont_wa_note">Быстрый прием заявок на вывоз ковров и консультация</p>
+            <div class="contact-card__actions">
+              <a href="https://wa.me/77475743393" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp" data-i18n="cont_wa_btn">Написать в WhatsApp</a>
+              <button type="button" class="btn btn--outline" id="copyPhoneBtn" data-phone="+77475743393" data-i18n="cont_copy_btn">Скопировать номер</button>
+            </div>
+          </div>
+
+          <!-- Instagram -->
+          <div class="contact-card">
+            <span class="contact-card__label">Instagram</span>
+            <h2 class="contact-card__value">@taza_klem_shieli</h2>
+            <p class="contact-card__note" data-i18n="cont_ig_note">Фото и видео процесса стирки, отзывы клиентов и акции</p>
+            <div class="contact-card__actions">
+              <a href="https://www.instagram.com/taza_klem_shieli/" target="_blank" rel="noopener noreferrer" class="btn btn--instagram" data-i18n="cont_ig_btn">Перейти в Instagram</a>
+            </div>
+          </div>
+
+          <!-- Адрес и график -->
+          <div class="contact-card">
+            <span class="contact-card__label" data-i18n="cont_addr_label">Адрес и режим работы</span>
+            <h2 class="contact-card__value" data-i18n="cont_addr_city">Арай мк Дуйсенбаева 13</h2>
+            <p class="contact-card__note" data-i18n="cont_schedule">Ежедневно: с 09:00 до 20:00 (без выходных)</p>
+            <div class="contact-card__actions">
+              <a href="tel:+77475743393" class="btn btn--primary" data-i18n="cont_call_btn">Позвонить сейчас</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 TAZA KILEM SHIELI — <span data-i18n="footer_rights">Кілем жуу орталығы. Все права защищены.</span></p>
+      <a href="index.html" class="footer__link" data-i18n="nav_home">Главная</a>
+    </div>
+  </footer>
+
+  <!-- Подключение jQuery и нашего класса -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/jquery-app.js"></script>
+</body>
+</html>

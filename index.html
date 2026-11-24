@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TAZA KILEM SHIELI — Кілем жуу орталығы</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand">
+        <img src="img/tazaklem.jpg" alt="TAZA KILEM логотип" class="brand__logo">
+        <div class="brand__text">
+          <span class="brand__title">TAZA KILEM</span>
+          <span class="brand__subtitle" data-i18n="brand_sub">кілем жуу орталығы • Шиелі</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav__link active" data-i18n="nav_home">Главная</a>
+        <a href="calculator.html" class="nav__link" data-i18n="nav_calc">Калькулятор</a>
+        <a href="contacts.html" class="nav__link" data-i18n="nav_contacts">Контакты</a>
+      </nav>
+
+      <div class="header__controls">
+        <!-- Переключатель языка (jQuery) -->
+        <div class="lang-switcher" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn" data-lang="kz">KZ</button>
+          <button type="button" class="lang-btn active" data-lang="ru">RU</button>
+        </div>
+
+        <button type="button" class="burger" id="burgerBtn" aria-label="Меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero секция -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="badge" data-i18n="hero_badge">Профессиональная химчистка ковров в Шиели</span>
+          <h1 class="hero__title" data-i18n="hero_title">Идеальная чистота и свежесть ваших ковров</h1>
+          <p class="hero__desc" data-i18n="hero_desc">
+            Бережная двухэтапная стирка на профессиональном оборудовании, выведение сложных пятен, сушка в специальной камере и бесплатная доставка в защитной упаковке.
+          </p>
+          <div class="hero__actions">
+            <a href="calculator.html" class="btn btn--primary" data-i18n="hero_btn_calc">Рассчитать стоимость</a>
+            <a href="contacts.html" class="btn btn--outline" data-i18n="hero_btn_order">Заказать вывоз</a>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <img src="img/tazaklem.jpg" alt="Таза Кілем Шиелі" class="hero__logo-img">
+          <div class="hero__price-box">
+            <span class="hero__price-label" data-i18n="hero_price_label">Единый тариф за чистку:</span>
+            <strong class="hero__price-value">450 ₸ / м²</strong>
+            <span class="hero__price-note" data-i18n="hero_price_note">Забор и доставка в упаковке — бесплатно</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Технологии мойки -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="tech_title">Технологии нашей мойки</h2>
+          <p class="section__subtitle" data-i18n="tech_subtitle">5 этапов глубокой очистки для безупречного результата</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card">
+            <div class="card__num">01</div>
+            <h3 class="card__title" data-i18n="tech_1_title">Удаление шерсти и пыли</h3>
+            <p class="card__text" data-i18n="tech_1_desc">
+              Перед стиркой ковер проходит глубокое выбивание и вакуумную чистку от песка, пыли, волос и шерсти домашних животных.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__num">02</div>
+            <h3 class="card__title" data-i18n="tech_2_title">Двухэтапная мойка</h3>
+            <p class="card__text" data-i18n="tech_2_desc">
+              Полноценная промывка ворса и основы ковра с обеих сторон роторными щетками с последующим тщательным полосканием.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__num">03</div>
+            <h3 class="card__title" data-i18n="tech_3_title">Удаление едких пятен</h3>
+            <p class="card__text" data-i18n="tech_3_desc">
+              Локальная обработка сложных загрязнений (чай, кофе, жир, следы маркеров и запахи) безопасными пятновыводителями.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__num">04</div>
+            <h3 class="card__title" data-i18n="tech_4_title">Сушка в специальном помещении</h3>
+            <p class="card__text" data-i18n="tech_4_desc">
+              После отжима в центрифуге ковры сушатся в закрытой сушильной камере с контролем температуры и вентиляции — без сырости и уличной пыли.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__num">05</div>
+            <h3 class="card__title" data-i18n="tech_5_title">Бесплатная доставка в упаковке</h3>
+            <p class="card__text" data-i18n="tech_5_desc">
+              Каждый чистый ковер расчесывается, ароматизируется и герметично упаковывается в пленку, чтобы не запачкаться при транспортировке.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Используемые средства -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="prod_title">Продукты, которые мы используем</h2>
+          <p class="section__subtitle" data-i18n="prod_subtitle">Сертифицированная профессиональная химия Karpaks Professional — безопасна для детей и животных</p>
+        </div>
+
+        <div class="grid grid--3">
+          <!-- Продукт 1 -->
+          <article class="product-card">
+            <span class="product-card__tag" data-i18n="prod_1_tag">Основная мойка</span>
+            <h3 class="product-card__title">Active F7 Ultra</h3>
+            <p class="product-card__desc" data-i18n="prod_1_desc">
+              Концентрированный шампунь для ковров. Глубоко проникает в структуру ворса, расщепляет грязь и возвращает яркость краскам.
+            </p>
+            <a href="https://karpaksprofessional.com/ru/active-f7-ultra-kontsentrirovanniy-sampun-dlya-kovrov" target="_blank" rel="noopener noreferrer" class="product-card__link" data-i18n="prod_link">
+              Подробнее о средстве →
+            </a>
+          </article>
+
+          <!-- Продукт 2 -->
+          <article class="product-card">
+            <span class="product-card__tag" data-i18n="prod_2_tag">Против едких пятен</span>
+            <h3 class="product-card__title">Force Spot Remover</h3>
+            <p class="product-card__desc" data-i18n="prod_2_desc">
+              Специальное профессиональное средство для выведения стойких и въевшихся пятен без повреждения деликатных волокон.
+            </p>
+            <a href="https://karpaksprofessional.com/ru/sredstvo-dlya-udaleniya-pyaten-force" target="_blank" rel="noopener noreferrer" class="product-card__link" data-i18n="prod_link">
+              Подробнее о средстве →
+            </a>
+          </article>
+
+          <!-- Продукт 3 -->
+          <article class="product-card">
+            <span class="product-card__tag" data-i18n="prod_3_tag">Финишный парфюм</span>
+            <h3 class="product-card__title">Aventus Carpet Perfume</h3>
+            <p class="product-card__desc" data-i18n="prod_3_desc">
+              Ковровый парфюм премиум-класса, который наносится после стирки и сушки, оставляя благородный и стойкий аромат свежести.
+            </p>
+            <a href="https://karpaksprofessional.com/ru/aventus-kovrovyye-parfumery" target="_blank" rel="noopener noreferrer" class="product-card__link" data-i18n="prod_link">
+              Подробнее о средстве →
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 TAZA KILEM SHIELI — <span data-i18n="footer_rights">Кілем жуу орталығы. Все права защищены.</span></p>
+      <a href="calculator.html" class="footer__link" data-i18n="nav_calc">Калькулятор</a>
+    </div>
+  </footer>
+
+  <!-- Подключение jQuery и нашего класса -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/jquery-app.js"></script>
+</body>
+</html>
