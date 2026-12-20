@@ -1,11 +1,11 @@
 /**
  * Класс TazaKilemApp на базе jQuery
  * Управляет мультиязычностью (KZ / RU), мобильным меню,
- * умным калькулятором ковров (450 тг/м²) и отправкой заказа в WhatsApp.
+ * умным калькулятором ковров (500 тг/м²) и отправкой заказа в WhatsApp.
  */
 class TazaKilemApp {
   constructor(config = {}) {
-    this.pricePerSqm = config.pricePerSqm || 450;
+    this.pricePerSqm = config.pricePerSqm || 500;
     this.whatsappNumber = config.whatsappNumber || '77475743393';
     this.storageKey = 'taza_kilem_lang';
     this.currentLang = localStorage.getItem(this.storageKey) || 'ru';
@@ -50,7 +50,7 @@ class TazaKilemApp {
         prod_link: 'Подробнее о средстве →',
 
         calc_title: 'Калькулятор стоимости стирки',
-        calc_subtitle: 'Введите длину и ширину ковра в метрах (тариф: 450 ₸ за 1 м²). После заполнения размеров автоматически появится строка для следующего ковра.',
+        calc_subtitle: 'Введите длину и ширину ковра в метрах (тариф: 500 ₸ за 1 м²). После заполнения размеров автоматически появится строка для следующего ковра.',
         calc_carpet_label: 'Ковер №',
         calc_length: 'Длина (м)',
         calc_width: 'Ширина (м)',
@@ -120,7 +120,7 @@ class TazaKilemApp {
         prod_link: 'Өнім туралы толығырақ →',
 
         calc_title: 'Жуу құнын есептеу калькуляторы',
-        calc_subtitle: 'Кілемнің ұзындығы мен енін метрмен енгізіңіз (тариф: 1 м² үшін 450 ₸). Өлшемді жазған соң келесі кілемге арналған жол автоматты түрде ашылады.',
+        calc_subtitle: 'Кілемнің ұзындығы мен енін метрмен енгізіңіз (тариф: 1 м² үшін 500 ₸). Өлшемді жазған соң келесі кілемге арналған жол автоматты түрде ашылады.',
         calc_carpet_label: 'Кілем №',
         calc_length: 'Ұзындығы (м)',
         calc_width: 'Ені (м)',
@@ -413,7 +413,7 @@ class TazaKilemApp {
 
 $(function () {
   window.tazaKilemApp = new TazaKilemApp({
-    pricePerSqm: 450,
+    pricePerSqm: 500,
     whatsappNumber: '77475743393' // Укажите ваш реальный номер без "+"
   });
 });
